@@ -2,4 +2,8 @@
 
 ***
 
+[install last release version with chocolatey](https://chocolatey.org/packages/ConsoleZ)
+
+***
+
 [last beta version](https://truck.it/p/ubjBF_SfFw)
