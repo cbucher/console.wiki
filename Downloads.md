@@ -6,4 +6,4 @@
 
 ***
 
-[last beta version](https://truck.it/p/ubjBF_SfFw)
+[last beta version](https://truck.it/p/X3G3aeLx5H)
