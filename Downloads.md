@@ -11,3 +11,9 @@
 ***
 
 [last beta version 1.08.0.13231](https://truck.it/p/ZT2UQJkYte)
+
+***
+
+WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
+
+[experimental version 1.08.0.13260](https://truck.it/p/kljnVwYTFj)
