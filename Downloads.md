@@ -10,7 +10,7 @@
 
 ***
 
-[last beta version 1.08.0.13231](https://truck.it/p/ZT2UQJkYte)
+[last beta version 1.08.0.13265](https://truck.it/p/_RFmD2KSDX)
 
 ***
 
