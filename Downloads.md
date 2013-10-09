@@ -18,5 +18,5 @@ WARNING! experimental version is a 'work in progress'! It's incomplete and unsta
 
 [experimental version 1.09.0.13281](https://truck.it/p/_h5p7iuATU)
 
-This version contains a change in the management of the keyboard. 
+This version contains a change in keyboard's handling.
 If you download it,  you agree to provide feedback [here](https://github.com/cbucher/console/issues/43).
