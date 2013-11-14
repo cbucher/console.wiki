@@ -10,7 +10,7 @@
 
 ***
 
-[last beta version 1.09.0.13310](https://truck.it/p/4S6_hmuEtx)
+[last beta version 1.09.0.13318](https://truck.it/p/I1lTd5XJql)
 
 This version contains a change in keyboard's handling.
 If you download it,  you agree to provide feedback [here](https://github.com/cbucher/console/issues/43).
