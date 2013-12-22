@@ -25,7 +25,7 @@ If you download it,  you agree to provide feedback [here](https://github.com/cbu
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
-[experimental version 1.09.1.13351](https://truck.it/p/faOqNzGDAQ)
+[experimental version 1.10.0.13355](https://truck.it/p/rvUbKwr_tQ)
 
 This version contains a change in keyboard's handling.
 If you download it,  you agree to provide feedback [here](https://github.com/cbucher/console/issues/43).
