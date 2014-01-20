@@ -22,7 +22,7 @@
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
-[experimental version 1.10.0.14015](https://truck.it/p/drtBmJ-kM_)
+[experimental version 1.10.0.14020](https://truck.it/p/V8yqChcbXA)
 
 This version supports IME.
 This version supports main/tab title format.
