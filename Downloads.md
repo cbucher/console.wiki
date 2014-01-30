@@ -16,13 +16,10 @@
 
 ***
 
-[last beta version 1.09.0.13326](https://truck.it/p/w-ytx04o7w)
+[last beta version 1.10.0.14030](https://truck.it/p/CeMoxHYtdL)
 
 ***
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
 [experimental version 1.10.0.14026](https://truck.it/p/UMeTs2JbDG)
-
-This version supports IME.
-This version supports main/tab title format.
