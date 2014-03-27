@@ -16,7 +16,7 @@
 
 ***
 
-[beta version 1.10.0.14085](https://truck.it/p/uxG_rgYGTy)
+[beta version 1.10.0.14085](https://dl.dumptruck.goldenfrog.com/p/uxG_rgYGTy/ConsoleZ.1.10.0.14085.7z?dl=1)
 
 ***
 
