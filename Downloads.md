@@ -24,4 +24,5 @@
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
-[experimental version 1.10.0.14077](https://truck.it/p/PGhbDehBLF)
+[experimental version 1.11.0.14096](https://truck.it/p/EFEo6HZSqb)
+Test "Attach consoles"/"Detach view" features.
