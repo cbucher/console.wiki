@@ -24,5 +24,14 @@
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
-[experimental version 1.11.0.14098](https://dl.dumptruck.goldenfrog.com/p/A_qrGwqIZE/ConsoleZ.1.11.0.14098.7z?dl=1)
-Test "Attach consoles"/"Detach view" features.
+[experimental version 1.11.0.14106](https://dl.dumptruck.goldenfrog.com/p/7sYYAMn_Bp/ConsoleZ.1.11.0.14106.7z?dl=1)
+
+Changes in 1.11.0 (experimental) (16 Apr 2014)
+
+    ! Window columns limit is now 300.
+    ! buffer columns limit is now 9999.
+    + Attach consoles.
+    + Detach view.
+    + Add horizontal bar cursor.
+    + Support current directory (%d) in format.
+    + Support external commands (syntax uses title formatting).
