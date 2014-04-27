@@ -24,14 +24,18 @@
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
-[experimental version 1.11.0.14106](https://dl.dumptruck.goldenfrog.com/p/7sYYAMn_Bp/ConsoleZ.1.11.0.14106.7z?dl=1)
+[experimental version 1.11.0.14117](https://dl.dumptruck.goldenfrog.com/p/-tQWn5uABn/ConsoleZ.1.11.0.14117.7z?dl=1)
 
-Changes in 1.11.0 (experimental) (16 Apr 2014)
+Changes in 1.11.0 (experimental) (27 Apr 2014)
 
     ! Window columns limit is now 300.
     ! buffer columns limit is now 9999.
+    ! Word selection is no longer limited to the window.
     + Attach consoles.
     + Detach view.
     + Add horizontal bar cursor.
-    + Support current directory (%d) in format.
+    + Add %d to text formatting syntax: current directory.
+    + Add %P to text formatting syntax: ID of last process attached to the console.
     + Support external commands (syntax uses title formatting).
+    + Support credential providers (allowing integration of additional authentication mechanisms
+      such as biometrics and smart cards).
