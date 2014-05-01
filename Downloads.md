@@ -24,14 +24,15 @@
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
-[experimental version 1.11.0.14119](https://dl.dumptruck.goldenfrog.com/p/9tujuW--3o/ConsoleZ.1.11.0.14119.7z?dl=1)
+[experimental version 1.11.0.14121](https://dl.dumptruck.goldenfrog.com/p/MX7t8JrY_B/ConsoleZ.1.11.0.14121.7z?dl=1)
 
-Changes in 1.11.0 (experimental) (29 Apr 2014)
+Changes in 1.11.0 (experimental) (01 May 2014)
 
     ! Window columns limit is now 300.
     ! buffer columns limit is now 9999.
     ! Word selection is no longer limited to the window.
     ! Minimize to systray when taskbar button is unchecked and systray icon is checked.
+    ! Changing docking position in settings no longer require restart.
     + Attach consoles.
     + Detach view.
     + Add horizontal bar cursor.
@@ -40,3 +41,5 @@ Changes in 1.11.0 (experimental) (29 Apr 2014)
     + Support external commands (syntax uses title formatting).
     + Support credential providers (allowing integration of additional authentication mechanisms
       such as biometrics and smart cards).
+    + New docking poitions: top middle, bottom middle, left middle and right middle.
+    + Quake like animation time is settable.
