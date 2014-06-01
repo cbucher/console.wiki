@@ -24,9 +24,9 @@
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
-[experimental version 1.11.0.14121](https://dl.dumptruck.goldenfrog.com/p/MX7t8JrY_B/ConsoleZ.1.11.0.14121.7z?dl=1)
+[experimental version 1.11.0.14152](https://dl.dumptruck.goldenfrog.com/p/2nFeNwWD7x/ConsoleZ.1.11.0.14152.7z?dl=1)
 
-Changes in 1.11.0 (experimental) (01 May 2014)
+Changes in 1.11.0 (experimental) (01 Jun 2014)
 
     ! Window columns limit is now 300.
     ! buffer columns limit is now 9999.
@@ -41,5 +41,7 @@ Changes in 1.11.0 (experimental) (01 May 2014)
     + Support external commands (syntax uses title formatting).
     + Support credential providers (allowing integration of additional authentication mechanisms
       such as biometrics and smart cards).
-    + New docking poitions: top middle, bottom middle, left middle and right middle.
+    + New docking positions: top middle, bottom middle, left middle and right middle.
     + Quake like animation time is settable.
+    + Add search bar.
+    * Fix aero toolbar drawing.
