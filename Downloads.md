@@ -24,15 +24,16 @@
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
-[experimental version 1.11.0.14152](https://dl.dumptruck.goldenfrog.com/p/2nFeNwWD7x/ConsoleZ.1.11.0.14152.7z?dl=1)
+[experimental version 1.11.0.14161](https://dl.dumptruck.goldenfrog.com/p/c-7-ho_KbT/ConsoleZ.1.11.0.14161.7z?dl=1)
 
-Changes in 1.11.0 (experimental) (01 Jun 2014)
+Changes in 1.11.0 (experimental) (10 Jun 2014)
 
     ! Window columns limit is now 300.
     ! buffer columns limit is now 9999.
     ! Word selection is no longer limited to the window.
     ! Minimize to systray when taskbar button is unchecked and systray icon is checked.
     ! Changing docking position in settings no longer require restart.
+    ! Redesign the tabbar (flat style).
     + Attach consoles.
     + Detach view.
     + Add horizontal bar cursor.
