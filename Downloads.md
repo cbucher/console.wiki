@@ -24,9 +24,9 @@
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
-[experimental version 1.11.0.14161](https://dl.dumptruck.goldenfrog.com/p/c-7-ho_KbT/ConsoleZ.1.11.0.14161.7z?dl=1)
+[experimental version 1.11.0.14162](https://dl.dumptruck.goldenfrog.com/p/X5sLWsQOk5/ConsoleZ.1.11.0.14162.7z?dl=1)
 
-Changes in 1.11.0 (experimental) (10 Jun 2014)
+Changes in 1.11.0 (experimental) (11 Jun 2014)
 
     ! Window columns limit is now 300.
     ! buffer columns limit is now 9999.
@@ -45,4 +45,6 @@ Changes in 1.11.0 (experimental) (10 Jun 2014)
     + New docking positions: top middle, bottom middle, left middle and right middle.
     + Quake like animation time is settable.
     + Add search bar.
+    + Allow disabling RTF in settings.
     * Fix aero toolbar drawing.
+    * Docking no longer affects maximized application.
