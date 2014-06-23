@@ -18,33 +18,10 @@
 
 ***
 
-[beta version 1.11.0.14108](https://dl.dumptruck.goldenfrog.com/p/Dev99JV9Q1/ConsoleZ.1.11.0.14108.7z?dl=1)
+[beta version 1.11.0.14174](https://dl.dumptruck.goldenfrog.com/p/zExFg_aaS6/ConsoleZ.1.11.0.14174.7z?dl=1)
 
 ***
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
 [experimental version 1.11.0.14163](https://dl.dumptruck.goldenfrog.com/p/cOWIID7gU-/ConsoleZ.1.11.0.14163.7z?dl=1)
-
-Changes in 1.11.0 (experimental) (12 Jun 2014)
-
-    ! Window columns limit is now 300.
-    ! buffer columns limit is now 9999.
-    ! Word selection is no longer limited to the window.
-    ! Minimize to systray when taskbar button is unchecked and systray icon is checked.
-    ! Changing docking position in settings no longer require restart.
-    ! Redesign the tabbar (flat style).
-    + Attach consoles.
-    + Detach view.
-    + Add horizontal bar cursor.
-    + Add %d to text formatting syntax: current directory.
-    + Add %P to text formatting syntax: ID of last process attached to the console.
-    + Support external commands (syntax uses title formatting).
-    + Support credential providers (allowing integration of additional authentication mechanisms
-      such as biometrics and smart cards).
-    + New docking positions: top middle, bottom middle, left middle and right middle.
-    + Quake like animation time is settable.
-    + Add search bar.
-    + Allow disabling RTF in settings.
-    * Fix aero toolbar drawing.
-    * Docking no longer affects maximized application.
