@@ -25,4 +25,4 @@
 
 WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
 
-[experimental version 1.11.0.14163](https://dl.dumptruck.goldenfrog.com/p/cOWIID7gU-/ConsoleZ.1.11.0.14163.7z?dl=1)
+[experimental version 1.12.0.14198](https://dl.dumptruck.goldenfrog.com/p/AJGhl4_OWR/ConsoleZ.1.12.0.14198.7z?dl=1)
