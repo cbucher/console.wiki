@@ -1,4 +1,4 @@
-#### last **amd64** release version 1.12.0.14282
+#### last **amd64/x64** release version 1.12.0.14282
 * [github](https://github.com/cbucher/console/releases/download/1.12.0/ConsoleZ.x64.1.12.0.14282.zip)
 * [mirror](https://dl.dumptruck.goldenfrog.com/p/L4kiy_y-TT/ConsoleZ.x64.1.12.0.14282.zip?dl=1)
 
@@ -19,10 +19,10 @@
 
 ***
 
-[beta version 1.12.0.14280](https://dl.dumptruck.goldenfrog.com/p/nDIoc1H8eV/ConsoleZ.1.12.0.14280.7z?dl=1)
+last [beta version 1.12.0.14280](https://dl.dumptruck.goldenfrog.com/p/nDIoc1H8eV/ConsoleZ.1.12.0.14280.7z?dl=1)
 
 ***
 
-WARNING! experimental version is a 'work in progress'! It's incomplete and unstable.
+**WARNING!** _experimental version is a 'work in progress'! It's incomplete and unstable._
 
-[experimental version 1.13.0.14350](https://dl.dumptruck.goldenfrog.com/p/5CrZJbnIup/ConsoleZ.1.13.0.14350.7z?dl=1)
+last [experimental version 1.13.0.14350](https://dl.dumptruck.goldenfrog.com/p/5CrZJbnIup/ConsoleZ.1.13.0.14350.7z?dl=1)
