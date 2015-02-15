@@ -1,14 +1,14 @@
-#### last **amd64/x64** release version 1.12.0.14282
-* [github](https://github.com/cbucher/console/releases/download/1.12.0/ConsoleZ.x64.1.12.0.14282.zip)
-* [mirror](https://dl.dumptruck.goldenfrog.com/p/L4kiy_y-TT/ConsoleZ.x64.1.12.0.14282.zip?dl=1)
+#### last **amd64/x64** release version 1.13.0.15044
+* [github](https://github.com/cbucher/console/releases/download/1.13.0/ConsoleZ.x64.1.13.0.15044.zip)
+* [mirror](https://dl.dumptruck.goldenfrog.com/p/L4kiy_y-TT/ConsoleZ.x64.1.13.0.15044.zip?dl=1)
 
-#### last **x86** release version 1.12.0.14282
-* [github](https://github.com/cbucher/console/releases/download/1.12.0/ConsoleZ.x86.1.12.0.14282.zip)
-* [mirror](https://dl.dumptruck.goldenfrog.com/p/L4kiy_y-TT/ConsoleZ.x86.1.12.0.14282.zip?dl=1)
+#### last **x86** release version 1.13.0.15044
+* [github](https://github.com/cbucher/console/releases/download/1.13.0/ConsoleZ.x86.1.13.0.15044.zip)
+* [mirror](https://dl.dumptruck.goldenfrog.com/p/L4kiy_y-TT/ConsoleZ.x86.1.13.0.15044.zip?dl=1)
 
-#### last **legacy & debug symbols** release version 1.12.0.14282
-* [github](https://github.com/cbucher/console/releases/download/1.12.0/ConsoleZ.1.12.0.14282.7z)
-* [mirror](https://dl.dumptruck.goldenfrog.com/p/L4kiy_y-TT/ConsoleZ.1.12.0.14282.7z?dl=1)
+#### last **legacy & debug symbols** release version 1.13.0.15044
+* [github](https://github.com/cbucher/console/releases/download/1.13.0/ConsoleZ.1.13.0.15044.7z)
+* [mirror](https://dl.dumptruck.goldenfrog.com/p/L4kiy_y-TT/ConsoleZ.1.13.0.15044.7z?dl=1)
 
 #### **all** release versions
 * [mirror](https://app.dumptruck.goldenfrog.com/#p/L4kiy_y-TT)
