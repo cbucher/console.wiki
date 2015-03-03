@@ -25,4 +25,6 @@ last [beta version 1.13.0.15044](https://dl.dumptruck.goldenfrog.com/p/b8URg_YbS
 
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [experimental version 1.13.0.15025](https://dl.dumptruck.goldenfrog.com/p/XcJD2bGcNN/ConsoleZ.1.13.0.15025.7z?dl=1)
+**Please report problems or feedback concerning the rendering performance improvements [here](https://github.com/cbucher/console/issues/183)!**
+
+last [experimental version 1.14.0.15062](https://dl.dumptruck.goldenfrog.com/p/dZGPvKnF9-/ConsoleZ.1.14.0.15062.7z?dl=1)
