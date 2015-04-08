@@ -27,4 +27,4 @@ last [beta version 1.13.0.15044](https://dl.dumptruck.goldenfrog.com/p/b8URg_YbS
 
 **Please report problems or feedback concerning the rendering performance improvements [here](https://github.com/cbucher/console/issues/183)!**
 
-last [experimental version 1.14.0.15083](https://dl.dumptruck.goldenfrog.com/p/kJl8h4vaT0/ConsoleZ.1.14.0.15083.7z?dl=1)
+last [experimental version 1.14.0.15098](https://dl.dumptruck.goldenfrog.com/p/SiXFT4pyJS/ConsoleZ.1.14.0.15098.7z?dl=1)
