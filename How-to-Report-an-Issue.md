@@ -9,6 +9,7 @@ Keep in mind that:
   * ConsoleZ reads the UNICODE console buffer and draw it.
 Console does not interpret, does not change, does not convert the characters.
 You can show the hidden console to be sure.
+![show console window](https://github.com/cbucher/console/wiki/console_window.png)
 
 
 2. Go to ConsoleZ [download section](https://github.com/cbucher/console/wiki/Downloads)
