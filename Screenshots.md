@@ -1,3 +1,6 @@
+# PowerShell progress bar
+![screenshot009](screenshot009.png)
+
 # Windows 8
 ![screenshot001](screenshot001.png)
 ![screenshot002](screenshot002.png)
