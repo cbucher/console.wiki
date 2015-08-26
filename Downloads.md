@@ -17,7 +17,7 @@
 
 ***
 
-last [beta version 1.14.0.15129](https://dl.dumptruck.goldenfrog.com/~361d1548/consoleZ/ConsoleZ.1.14.0.15129.7z?dl=1)
+last [beta version 1.14.0.15237](https://dl.dumptruck.goldenfrog.com/p/djBn8NRGWi/ConsoleZ.1.15.0.15237.7z?dl=1)
 
 ***
 
