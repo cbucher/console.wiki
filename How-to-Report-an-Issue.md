@@ -27,3 +27,5 @@ Include the exact text of any error messages if applicable (or upload screenshot
 * **Diagnostic report** - Create a diagnostic report and post it as code (surrounded by triple backquotes)
 ![diagnose](https://github.com/cbucher/console/wiki/diagnose.png)
 * Include **only one** problem per ticket
+* If you report a **crash**, you must provide a **crash dump**. To generate a crash dump: create registry key `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps`. If you didn't install a post mortem debugger, you should find crash dump here: `%LOCALAPPDATA%\CrashDumps`. (If you need assistance, you can read [this documentation](https://msdn.microsoft.com/en-us/library/windows/desktop/bb787181%28v=vs.85%29.aspx)).
+**Zip it and upload it to Dropbox, Google Drive, or a similar service, then indicate the link in the issue.**
