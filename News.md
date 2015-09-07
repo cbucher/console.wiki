@@ -1,3 +1,7 @@
+## 09/07/2015
+
+Last beta version of the milestone 1.15 has been released.
+
 ## 08/26/2015
 
 First beta version of the milestone 1.15 has been released.
