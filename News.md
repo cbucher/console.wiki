@@ -1,6 +1,11 @@
+## 09/09/2015
+
+Third beta version of the milestone 1.15 has been released.
+Windows XP compatibility has been fixed. Task button progress bar has been removed in X86 legacy version for Windows XP compatibility. I promised to maintain compatibility in this version, but there is no guarantee with version 1.16!
+
 ## 09/07/2015
 
-Last beta version of the milestone 1.15 has been released.
+Second beta version of the milestone 1.15 has been released.
 
 ## 08/26/2015
 
