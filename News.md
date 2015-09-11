@@ -1,3 +1,8 @@
+## 09/11/2015
+
+Fourth beta version of the milestone 1.15 has been released.
+Windows XP compatibility has been fixed, again. I had to add a hard coded array for localization. I confirm that Windows XP will be dead in milestone 1.16!
+
 ## 09/09/2015
 
 Third beta version of the milestone 1.15 has been released.
