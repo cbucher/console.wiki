@@ -1,4 +1,4 @@
-## last pre-release version 1.15.0.15253 :heavy_exclamation_mark:
+## last release version 1.15.0.15253 :heavy_exclamation_mark:
 #### **amd64/x64**
   * [github](https://github.com/cbucher/console/releases/download/1.15.0/ConsoleZ.x64.1.15.0.15253.zip)
 
@@ -7,19 +7,6 @@
 
 #### **legacy & debug symbols**
 * [github](https://github.com/cbucher/console/releases/download/1.15.0/ConsoleZ.1.15.0.15253.7z)
-
-***
-
-## last release version 1.14.0.15129
-#### **amd64/x64**
-* [github](https://github.com/cbucher/console/releases/download/1.14.0/ConsoleZ.x64.1.14.0.15129.zip)
-
-#### **x86**
-* [github](https://github.com/cbucher/console/releases/download/1.14.0/ConsoleZ.x86.1.14.0.15129.zip)
-
-#### **legacy & debug symbols**
-* [github](https://github.com/cbucher/console/releases/download/1.14.0/ConsoleZ.1.14.0.15129.7z)
-* [mirror](https://dl.dumptruck.goldenfrog.com/~361d1548/consoleZ/ConsoleZ.1.14.0.15129.7z?dl=1)
 
 ***
 
