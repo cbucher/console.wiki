@@ -1,3 +1,7 @@
+## 09/16/2015
+
+Stable version 1.15.0.15253 has been released.
+
 ## 09/11/2015
 
 Fourth beta version of the milestone 1.15 has been released.
