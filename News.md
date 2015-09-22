@@ -1,3 +1,8 @@
+## 09/21/2015
+
+A specification of *workspace* is going on [here](https://github.com/cbucher/console/issues/274). I intend to list the features concerning tabs, views or saving/restoring *workspace* (people often talk of "session").
+According the number of participants, this can be a large coherent development (a base for future features) or a minimal code with no possibility of extension.
+
 ## 09/16/2015
 
 Stable version 1.15.0.15253 has been released.
