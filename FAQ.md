@@ -15,3 +15,9 @@ Open the manual (press F1 in ConsoleZ) and follow instructions from`Using Consol
 First: verify your settings.
 Second: Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings`section. **Windows** calculates the max number of row/column using the primary monitor size and the **Windows** console font size (do not confuse with ConsoleZ font!).
 
+## How to use quake like console animation?
+Quake like animation requires:
+- a global hotkey to hide/show the application. (Go to `Hotkeys`section in settings.)
+- a docking to a screen edge. (Go to `Appearance`section in settings.)
+
+
