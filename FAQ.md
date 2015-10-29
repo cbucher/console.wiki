@@ -20,4 +20,8 @@ Quake like animation requires:
 - a global hotkey to hide/show the application. (Go to `Hotkeys`section in settings.)
 - a docking to a screen edge. (Go to `Appearance`section in settings.)
 
+## Why background color doesn't change?
+You configure a background color in settings (`tabs/background`), and you see another color. The color you configured will replace the background color number 0. See in your shell documentation how to change the color number.
+
+
 
