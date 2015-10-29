@@ -27,5 +27,6 @@ Quake like animation requires:
 ## Why background color doesn't change?
 You configure a background color in settings (`tabs/background`), and you see another color. The color you configured will replace the background color number 0. See in your shell documentation how to change the color number.
 
-
-
+## Why ConsoleZ cannot start after settings modification?
+Usually, that means you configured a shell that cannot start. When you configure a shell, verify it starts before exiting the application. Never modify the first (default) tab settings. Test and if verification is OK, move your tab settings in first place.
+By default, your configuration file is located in `%APPDATA%\console` directory. Rename it to reset configuration.
