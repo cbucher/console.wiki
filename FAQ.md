@@ -5,6 +5,13 @@
 - Yes it does: You can use [ansicon](https://github.com/adoxa/ansicon) to translate ANSI escape codes. Even with this tool, ANSI escaping is still restricted to **Windows** console capabilities. So, you are limited to 16 colors.
 *Personally, it doesn't bother me. I never needed more than 8 different text colors to display readable text!*
 
-## Menu bar hidden
-You are lost because you have unchecked "show menu" in settings. See the solution [here](https://github.com/cbucher/console/issues/277).
+## How to restore hidden menu bar?
+Press the alt key.
+
+## Why UI becomes strange/ugly/misaligned?
+Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings`section.
+
+## Why am I limited in number of row/column?
+First: verify your settings.
+Second: Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings`section. **Windows** calculates the max number of row/column using the primary monitor size and the **Windows** console font size (do not confuse with ConsoleZ font!).
 
