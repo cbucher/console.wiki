@@ -8,6 +8,10 @@
 ## How to restore hidden menu bar?
 Press the alt key.
 
+## Why manual is blank?
+Press F1 or use the menu to open the manual.
+If blank page with no content is displayed, then you have to disable the security restriction. See [here](http://www.helpscribble.com/chmnetwork.html) or [here](http://weblog.helpware.net/?p=36).
+
 ## Why UI becomes strange/ugly/misaligned?
 Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings`section.
 
