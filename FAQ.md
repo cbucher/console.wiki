@@ -19,14 +19,14 @@ Open the manual (press F1 in ConsoleZ) and follow instructions from`Using Consol
 First: verify your settings.
 Second: Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings`section. **Windows** calculates the max number of row/column using the primary monitor size and the **Windows** console font size (do not confuse with ConsoleZ font!).
 
-## How to use quake like console animation?
+## How to use a quake-like console animation?
 Quake like animation requires:
 - a global hotkey to hide/show the application. (Go to `Hotkeys`section in settings.)
 - a docking to a screen edge. (Go to `Appearance`section in settings.)
 
-## Why background color doesn't change?
+## Why doesn't the background color change?
 You configure a background color in settings (`tabs/background`), and you see another color. The color you configured will replace the background color number 0. See in your shell documentation how to change the color number.
 
-## Why ConsoleZ cannot start after settings modification?
+## Why won't ConsoleZ start after a settings modification?
 Usually, that means you configured a shell that cannot start. When you configure a shell, verify it starts before exiting the application. Never modify the first (default) tab settings. Test and if verification is OK, move your tab settings in first place.
 By default, your configuration file is located in `%APPDATA%\console` directory. Rename it to reset configuration.
