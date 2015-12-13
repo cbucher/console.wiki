@@ -8,7 +8,7 @@
 ## How to restore hidden menu bar?
 Press the alt key.
 
-## Why manual is blank?
+## Why is the manual (help) blank?
 Press F1 or use the menu to open the manual.
 If blank page with no content is displayed, then you have to disable the security restriction. See [here](http://www.helpscribble.com/chmnetwork.html) or [here](http://weblog.helpware.net/?p=36).
 
