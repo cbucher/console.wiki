@@ -1,4 +1,4 @@
-## last *stable* release - *version 1.15.0.15253* :heavy_exclamation_mark:
+## last *stable* release - *version 1.15.0.15253*
 #### **amd64/x64**
 * [github](https://github.com/cbucher/console/releases/download/1.15.0/ConsoleZ.x64.1.15.0.15253.zip)
 * [chocolatey](https://chocolatey.org/packages/ConsoleZ)
@@ -23,4 +23,4 @@ last [**beta** release - *version 1.15.0.15253*](https://dl.dumptruck.goldenfrog
 
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [**experimental** release - *version 1.16.0.16005*](https://dl.dumptruck.goldenfrog.com/p/j7G4Xdjc32/ConsoleZ.1.16.0.16005.7z?dl=1)
+last [**experimental** release - *version 1.16.0.16017*](https://dl.dumptruck.goldenfrog.com/p/i7mdj_pcfI/ConsoleZ.1.16.0.16017.7z?dl=1) :heavy_exclamation_mark:
