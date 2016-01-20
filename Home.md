@@ -25,7 +25,8 @@ ConsoleZ features include:
 * Quake style console animation 
 * Strict monospace font rendering 
 * Settable opacity of text background color 
-* Full screen 
+* Full screen
+* Typographic ligatures
 * and more... 
 
 **NOTE: ConsoleZ is NOT a shell. Therefore, it does not implement shell features like command-line completion, syntax coloring, command history, etc.**
