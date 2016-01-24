@@ -12,15 +12,10 @@
 
 ***
 
-## all *stable* releases
-* [mirror](https://app.dumptruck.goldenfrog.com/#p/L4kiy_y-TT)
-
-***
-
 last [**beta** release - *version 1.15.0.15253*](https://dl.dumptruck.goldenfrog.com/p/Gfr6wnukTS/ConsoleZ.1.15.0.15253.7z?dl=1)
 
 ***
 
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [**experimental** release - *version 1.16.0.16019*](https://dl.dumptruck.goldenfrog.com/p/nJhVW_6i7U/ConsoleZ.1.16.0.16019.7z?dl=1) :heavy_exclamation_mark:
+last [**experimental** release - *version 1.16.0.16023*](http://code.fosshub.com/ConsoleZ/download/ConsoleZ.1.16.0.16023.7z) :heavy_exclamation_mark:
