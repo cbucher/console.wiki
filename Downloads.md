@@ -12,10 +12,10 @@
 
 ***
 
-last [**beta** release - *version 1.15.0.15253*](https://dl.dumptruck.goldenfrog.com/p/Gfr6wnukTS/ConsoleZ.1.15.0.15253.7z?dl=1)
+last [**beta** release - *version 1.15.0.15253*](http://code.fosshub.com/ConsoleZ/downloads)
 
 ***
 
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [**experimental** release - *version 1.16.0.16023*](http://code.fosshub.com/ConsoleZ/download/ConsoleZ.1.16.0.16023.7z) :heavy_exclamation_mark:
+last [**experimental** release - *version 1.16.0.16023*](http://code.fosshub.com/ConsoleZ/downloads) :heavy_exclamation_mark:
