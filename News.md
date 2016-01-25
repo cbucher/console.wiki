@@ -1,3 +1,8 @@
+## 01/25/2016
+
+Experimental and beta versions are now hosted on [CODE FOSSHUB](http://code.fosshub.com/ConsoleZ).
+Please report download problems on [![Join the chat at https://gitter.im/cbucher/console](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cbucher/console?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).
+
 ## 09/21/2015
 
 A specification of *workspace* is going on [here](https://github.com/cbucher/console/issues/274). I intend to list the features concerning tabs, views or saving/restoring *workspace* (people often talk of "session").
