@@ -12,10 +12,10 @@
 
 ***
 
-last [**beta** release - *version 1.15.0.15253*](http://code.fosshub.com/ConsoleZ/downloads)
+last [**beta** release - *version 1.16.0.16029*](http://code.fosshub.com/ConsoleZ/downloads) :heavy_exclamation_mark:
 
 ***
 
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [**experimental** release - *version 1.16.0.16023*](http://code.fosshub.com/ConsoleZ/downloads) :heavy_exclamation_mark:
+last [**experimental** release - *version 1.16.0.16023*](http://code.fosshub.com/ConsoleZ/downloads)
