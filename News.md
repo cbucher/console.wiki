@@ -1,3 +1,8 @@
+## 01/29/2016
+
+First beta version of the milestone 1.16 has been released. your feedback will be appreciate on [![Join the chat at https://gitter.im/cbucher/console](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cbucher/console?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).
+You can download this version here: [**beta** release - *version 1.16.0.16029*](http://code.fosshub.com/ConsoleZ/downloads).
+
 ## 01/25/2016
 
 Experimental and beta versions are now hosted on [CODE FOSSHUB](http://code.fosshub.com/ConsoleZ).
