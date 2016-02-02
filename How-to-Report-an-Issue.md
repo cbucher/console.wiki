@@ -1,14 +1,14 @@
-Do not confuse forum and bug tracker. If you have questions, please use a question and answer web site, where people take time to help you, like stackoverflow or superuser.
+Do not confuse forum and bug tracker. If you have questions concerning ConsoleZ use [![Join the chat at https://gitter.im/cbucher/console](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cbucher/console?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge); otherwise, use a dedicated community web site, where people take time to help you, like stackoverflow or superuser.
 
 # How to file a bug
 
-1. Check if your **cannot** reproduce your problem **without** ConsoleZ. In this case this is not a ConsoleZ bug and so don't create an issue.
+1. Check if you **cannot** reproduce your problem **without** ConsoleZ. In this case, this is not a ConsoleZ bug and so don't create an issue.
 Keep in mind that:
 
   * ConsoleZ is not a shell. The shell is the one you configured in tabs settings.
   * ConsoleZ reads the UNICODE console buffer and draw it.
 Console does not interpret, does not change, does not convert the characters.
-You can show the hidden console to be sure.
+You can show the hidden Windows console to be sure.
 ![show console window](https://github.com/cbucher/console/wiki/console_window.png)
 
 
@@ -27,5 +27,14 @@ Include the exact text of any error messages if applicable (or upload screenshot
 * **Diagnostic report** - Create a diagnostic report and post it as code (surrounded by triple backquotes)
 ![diagnose](https://github.com/cbucher/console/wiki/diagnose.png)
 * Include **only one** problem per ticket
-* If you report a **crash**, you must provide a **crash dump**. To generate a crash dump: create registry key `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps`. If you didn't install a post mortem debugger, you should find crash dump here: `%LOCALAPPDATA%\CrashDumps`. (If you need assistance, you can read [this documentation](https://msdn.microsoft.com/en-us/library/windows/desktop/bb787181%28v=vs.85%29.aspx)).
-**Zip it and upload it to Dropbox, Google Drive, or a similar service, then indicate the link in the issue.**
+* If you report a **crash**, you must provide a **crash dump**.
+
+    By default, if you don't have installed a post mortem debugger, use Windows Error Reporting (WER). If you have installed Visual Studio you have replaced WER by Visual Studio. Verify the registry settings located in `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AeDebug` to be sure.
+
+    To generate a crash dump with **WER**: create registry key `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps`. If you didn't install a post mortem debugger, you should find crash dump here: `%LOCALAPPDATA%\CrashDumps`. (If you need assistance, you can read [this documentation](https://msdn.microsoft.com/en-us/library/windows/desktop/bb787181%28v=vs.85%29.aspx)).
+
+    To generate a crash dump with **Visual Studio**: if Visual Studio is not installed as post mortem debugger, attach Visual Studio to the console.exe process or the shell process (depending on what is crashing). The shell PID is displayed in ConsoleZ status bar. When the crash occurred, type this command: `.dump /map C:\filename.dmp`. That is a period before the word dump (very important!).
+
+    To generate a crash dump with **WinDbg**: if WinDbg is not installed as post mortem debugger, attach WinDbg to the console.exe process or the shell process (depending on what is crashing). The shell PID is displayed in ConsoleZ status bar. When the crash occurred, use the menu `Debug/Save Dump As...`.
+
+    **Zip it and upload it to Dropbox, Google Drive, or a similar service, then indicate the link in the issue.**
