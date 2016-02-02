@@ -13,7 +13,7 @@ You can show the hidden Windows console to be sure.
 
 
 2. Go to ConsoleZ [download section](https://github.com/cbucher/console/wiki/Downloads)
-3. Verify the lastest version (experimental, beta or release) doesn't fix your problem
+3. Verify if the latest version (experimental, beta or release) doesn't fix your problem
 4. Go to ConsoleZ [issue tracker on GitHub](https://github.com/cbucher/console/issues)
 5. Search for existing issues using the search field at the top of the page
 6. File a new issue including the info listed below
