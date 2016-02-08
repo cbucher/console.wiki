@@ -12,7 +12,7 @@
 
 ***
 
-last [**beta** release - *version 1.16.0.16029*](http://code.fosshub.com/ConsoleZ/downloads) :heavy_exclamation_mark:
+last [**beta** release - *version 1.16.0.16038*](https://github.com/cbucher/console/releases/download/1.16.0/ConsoleZ.1.16.0.16038.7z) :heavy_exclamation_mark:
 
 ***
 
