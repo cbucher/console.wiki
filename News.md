@@ -1,3 +1,7 @@
+## 02/09/2016
+
+Stable version 1.16.0.16038 has been released.
+
 ## 02/08/2016
 
 Last beta version of the milestone 1.16 has been released. Your feedback will be appreciate on [![Join the chat at https://gitter.im/cbucher/console](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cbucher/console?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).
