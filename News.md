@@ -5,7 +5,6 @@ Stable version 1.16.0.16038 has been released.
 ## 02/08/2016
 
 Last beta version of the milestone 1.16 has been released. Your feedback will be appreciate on [![Join the chat at https://gitter.im/cbucher/console](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cbucher/console?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge).
-You can download this version here: [**beta** release - *version 1.16.0.16038*](https://github.com/cbucher/console/releases/download/1.16.0/ConsoleZ.1.16.0.16038.7z).
 
 ## 01/29/2016
 
