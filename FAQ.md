@@ -19,10 +19,10 @@ Open the manual (press F1 in ConsoleZ) and follow instructions from`Using Consol
 First: verify your settings.
 Second: Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings`section. **Windows** calculates the max number of row/column using the primary monitor size and the **Windows** console font size (do not confuse with ConsoleZ font!).
 
-## How to use a quake-like console animation?
-Quake like animation requires:
-- a global hotkey to hide/show the application. (Go to `Hotkeys`section in settings.)
-- a docking to a screen edge. (Go to `Appearance`section in settings.)
+## How to use a Quake-style console animation?
++ This animation requires a global hotkey to hide/show the application. Assign a hotkey to the command *Activate ConsoleZ (global)* in *Settings/HotKeys*.
++ Window must be docked to a screen edge to determine animation direction. Select a *Docking* value, other than none, in *Settings/Appearance*.
++ If AERO is active, non-client area is not supported. Consider to uncheck *Caption* and *Resizable*. 
 
 ## Why doesn't the background color change?
 You configure a background color in settings (`tabs/background`), and you see another color. The color you configured will replace the background color number 0. See in your shell documentation how to change the color number.
