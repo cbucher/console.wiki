@@ -7,7 +7,7 @@ Keep in mind that:
 
   * ConsoleZ is not a shell. The shell is the one you configured in tabs settings.
   * ConsoleZ reads the UNICODE console buffer and draw it.
-Console does not interpret, does not change, does not convert the characters.
+ConsoleZ does not interpret, does not change, does not convert the characters.
 You can show the hidden Windows console to be sure.
 ![show console window](https://github.com/cbucher/console/wiki/console_window.png)
 
