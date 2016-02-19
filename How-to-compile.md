@@ -9,7 +9,7 @@ You also need [boost](http://www.boost.org/).
 To configure boost include path (in *Console* and *ConsoleHook* projects) , you can see files named *BoostIncludePath.props.user.template*, the usage is described inside.
 
 **To build localized DLLs**, you need
-- iconv.exe ([GNU tools](http://unxutils.sourceforge.net/)).
+- iconv.exe ([GNU tools](https://mlocati.github.io/gettext-iconv-windows/)).
 
 And finally, **to build the help file**, you need
 - [HTML Help Workshop and Documentation](http://www.microsoft.com/en-us/download/details.aspx?id=21138),
