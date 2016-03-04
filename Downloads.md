@@ -12,7 +12,7 @@
 
 ***
 
-last [**beta** release - *version 1.16.1.16060*](http://code.fosshub.com/ConsoleZ/downloads) :heavy_exclamation_mark:
+last [**beta** release - *version 1.16.1.16063*](http://code.fosshub.com/ConsoleZ/downloads) :heavy_exclamation_mark:
 
 ***
 
