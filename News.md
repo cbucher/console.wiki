@@ -1,3 +1,7 @@
+## 03/11/2016
+
+Stable version 1.16.1.16068 has been released.
+
 ## 03/03/2016
 
 Beta version 1.16.1.16063 has been released.
