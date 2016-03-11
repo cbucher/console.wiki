@@ -1,18 +1,18 @@
-## last *stable* release - *version 1.16.0.16038*
+## last *stable* release - *version 1.16.1.16068* :heavy_exclamation_mark:
 #### **amd64/x64**
-* [github](https://github.com/cbucher/console/releases/download/1.16.0/ConsoleZ.x64.1.16.0.16038.zip)
+* [github](https://github.com/cbucher/console/releases/download/1.16.1/ConsoleZ.x64.1.16.1.16068.zip)
 * [chocolatey](https://chocolatey.org/packages/ConsoleZ)
 
 #### **x86**
-* [github](https://github.com/cbucher/console/releases/download/1.16.0/ConsoleZ.x86.1.16.0.16038.zip)
+* [github](https://github.com/cbucher/console/releases/download/1.16.1/ConsoleZ.x86.1.16.1.16068.zip)
 * [chocolatey](https://chocolatey.org/packages/ConsoleZ)
 
 #### **full = amd64/x64 + x86 + legacy + debug symbols**
-* [github](https://github.com/cbucher/console/releases/download/1.16.0/ConsoleZ.1.16.0.16038.7z)
+* [github](https://github.com/cbucher/console/releases/download/1.16.1/ConsoleZ.1.16.1.16068.7z)
 
 ***
 
-last [**beta** release - *version 1.16.1.16063*](http://code.fosshub.com/ConsoleZ/downloads) :heavy_exclamation_mark:
+last [**beta** release - *version 1.16.1.16063*](http://code.fosshub.com/ConsoleZ/downloads)
 
 ***
 
