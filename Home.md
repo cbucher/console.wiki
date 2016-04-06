@@ -19,14 +19,15 @@ ConsoleZ features include:
 * Splitting Tabs into views (horizontally and vertically) 
 * Grouping views (so input sent to one goes to all of them) 
 * Windows Vista aero glass theme 
-* Windows 7 jumplist 
+* Windows 7 jump list 
 * Windows 8 wallpapers on dual screen 
 * Zooming with Ctrl-Mouse 
 * Quake style console animation 
-* Strict monospace font rendering 
+* Strict mono-space font rendering 
 * Settable opacity of text background color 
 * Full screen
 * Typographic ligatures
+* Snippets
 * and more... 
 
 **NOTE: ConsoleZ is NOT a shell. Therefore, it does not implement shell features like command-line completion, syntax coloring, command history, etc.**
