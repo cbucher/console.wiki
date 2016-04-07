@@ -31,3 +31,7 @@ You configure a background color in settings (`tabs/background`), and you see an
 Usually, that means you configured a shell that cannot start. When you configure a shell, verify it starts before exiting the application. Never modify the first (default) tab settings. Test and if verification is OK, move your tab settings in first place.
 By default, your configuration file is located in `%APPDATA%\console` directory. Otherwise, it is located in the same directory as ConsoleZ program.
 Rename it to reset configuration.
+
+## How to configure ConsoleZ's language?
+ConsoleZ language loading follows Windows standard order: first the user language, second the system language and last the neutral language (english).
+Resource dlls, named (console_*<(ISO 639-2/B>*.dll), are optional. They can be renamed or deleted.
