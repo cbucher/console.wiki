@@ -1,5 +1,7 @@
 If you want to contribute, clone this repository and do a pull request.
 
+# Add a new language
+
 Localize ConsoleZ can be done in few steps:
 
 1. Create the language folder:
@@ -47,3 +49,29 @@ You can repeat steps from 3 to 6 as many times as necessary.
 Note the ini file and the RC file are stored in GitHub as UTF-8 with BOM! I don't find how to patch and visualize differences with default Unicode format (UCS-2 LE). So we use **iconv** to convert RC file from UTF-8 to UCS-2 LE during the build.
 
 People that want to contribute but don't know how to modify a RC file or cannot compile (steps 5 and 6) can contact me in this [issue](https://github.com/cbucher/console/issues/303). The RC file can be modified by another developer.
+
+# Correct or update an existing language
+
+You can easily correct the translation from your web navigator!
+In this example, your user is named chrisz76 :wink:
+
+1. From your fork, in `code` tab, go to `l10n` folder:
+![image](https://cloud.githubusercontent.com/assets/18527052/14598531/dfbe0b12-0552-11e6-97ab-e63b2ebd943f.png)
+
+2. go to language folder:
+![image](https://cloud.githubusercontent.com/assets/18527052/14598504/ba5acd24-0552-11e6-9308-2ecdb01ddc8b.png)
+
+3. Edit the ini file:
+![image](https://cloud.githubusercontent.com/assets/363759/14598579/400117d0-0553-11e6-8f44-b58b47d6b6a5.png)
+![image](https://cloud.githubusercontent.com/assets/363759/14598632/833fa48a-0553-11e6-83ad-83762dd40053.png)
+
+4. Modify and start a pull request:
+![image](https://cloud.githubusercontent.com/assets/363759/14598933/f5981e80-0554-11e6-867f-b065805d3601.png)
+
+5. Create pull request (this pull request targets your fork! I recommend not to merge and keep your master branch synchronized with *cbucher* master branch):
+![image](https://cloud.githubusercontent.com/assets/363759/14598989/38a4e532-0555-11e6-9b2c-f1625d65f9bc.png)
+
+6. From your fork, in `code` tab, propose pull request to *cbucher* fork:
+![image](https://cloud.githubusercontent.com/assets/363759/14599653/e18ea9aa-0558-11e6-818d-90989161b641.png)
+
+![image](https://cloud.githubusercontent.com/assets/363759/14599717/40ef9d0a-0559-11e6-9f48-ac59c3335ae3.png)
