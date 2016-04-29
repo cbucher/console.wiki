@@ -1,4 +1,4 @@
-## last *stable* release - *version 1.16.1.16068* :heavy_exclamation_mark:
+## last *stable* release - *version 1.16.1.16068*
 #### **amd64/x64**
 * [github](https://github.com/cbucher/console/releases/download/1.16.1/ConsoleZ.x64.1.16.1.16068.zip)
 * [chocolatey](https://chocolatey.org/packages/ConsoleZ)
@@ -12,7 +12,7 @@
 
 ***
 
-last [**beta** release - *version 1.16.1.16063*](http://code.fosshub.com/ConsoleZ/downloads)
+last [**beta** release - *version 1.17.0.16120*](http://code.fosshub.com/ConsoleZ/downloads) :heavy_exclamation_mark:
 
 ***
 
