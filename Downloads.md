@@ -8,7 +8,7 @@
 * [chocolatey](https://chocolatey.org/packages/ConsoleZ)
 
 #### **full = amd64/x64 + x86 + legacy + debug symbols**
-* [github](https://github.com/cbucher/console/releases/download/1.16.1/ConsoleZ.1.16.1.16068.7z)
+* [github](https://github.com/cbucher/console/releases/download/1.17.0/ConsoleZ.1.17.0.16129.7z)
 
 ***
 
