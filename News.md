@@ -1,3 +1,9 @@
+## 18/08/2016
+
+Experimental version 1.17.1.16230 has been released.
+
+`code.fosshub.com` has been permanently closed down. I chose `bintray` as substitute for sharing experimental and beta versions.
+
 ## 05/08/2016
 
 Stable version 1.17.0.16129 has been released.
