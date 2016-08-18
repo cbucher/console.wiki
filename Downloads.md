@@ -18,4 +18,4 @@ last [**beta** release - *version 1.17.0.16120*](http://code.fosshub.com/Console
 
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [**experimental** release - *version 1.17.0.16112*](http://code.fosshub.com/ConsoleZ/downloads)
+last [**experimental** release - *version 1.17.1.16230*](https://dl.bintray.com/cbucher/ConsoleZ/1.17.1.16230/)
