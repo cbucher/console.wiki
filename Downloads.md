@@ -1,4 +1,4 @@
-## last *stable* release - *version 1.17.0.16129*  :heavy_exclamation_mark:
+## last *stable* release - *version 1.17.0.16129*
 #### **amd64/x64**
 * [github](https://github.com/cbucher/console/releases/download/1.17.0/ConsoleZ.x64.1.17.0.16129.zip)
 * [chocolatey](https://chocolatey.org/packages/ConsoleZ)
@@ -18,4 +18,4 @@ last [**beta** release - *version 1.17.0.16120*](http://code.fosshub.com/Console
 
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [**experimental** release - *version 1.17.1.16230*](https://dl.bintray.com/cbucher/ConsoleZ/1.17.1.16230/)
+last [**experimental** release - *version 1.17.1.16236*](https://dl.bintray.com/cbucher/ConsoleZ/1.17.1.16236/)  :heavy_exclamation_mark:
