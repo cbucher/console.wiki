@@ -12,10 +12,10 @@
 
 ***
 
-last [**beta** release - *version 1.17.0.16120*](http://code.fosshub.com/ConsoleZ/downloads)
+last [**beta** release - *version 1.17.1.16246*](https://dl.bintray.com/cbucher/ConsoleZ/1.17.1.16246/)  :heavy_exclamation_mark:
 
 ***
 
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [**experimental** release - *version 1.17.1.16236*](https://dl.bintray.com/cbucher/ConsoleZ/1.17.1.16236/)  :heavy_exclamation_mark:
+last [**experimental** release - *version 1.17.1.16236*](https://dl.bintray.com/cbucher/ConsoleZ/1.17.1.16236/)
