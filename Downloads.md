@@ -13,7 +13,7 @@
 
 ***
 
-last [**beta** release - *version 1.17.1.16246*](https://dl.bintray.com/cbucher/ConsoleZ/1.17.1.16246/)
+last [**beta** release - *version 1.17.1.16246*]()
 
 ***
 
