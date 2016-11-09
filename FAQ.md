@@ -35,3 +35,9 @@ Rename it to reset configuration.
 ## How to configure ConsoleZ's language?
 ConsoleZ language loading follows Windows standard order: first the user language, second the system language and last the neutral language (english).
 Resource dlls, named (console_*<(ISO 639-2/B>*.dll), are optional. They can be renamed or deleted.
+
+## 64bits shell crashes on Loading / Attaching
+Verify the executable has been built with large address support enabled. (See https://github.com/cbucher/console/issues/354)
+
+## DLL injection has failed (reason: (GetThreadContext)The parameter is incorrect.
+You use 32bits version of ConsoleZ and attempt to load 64bits shell. **Install 64bits version of ConsoleZ on 64bits OSes!**
