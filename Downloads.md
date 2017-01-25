@@ -19,4 +19,4 @@ last [**beta** release - *version 1.17.2.16311*](https://dl.bintray.com/cbucher/
 
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [**experimental** release - *version 1.18.0.17023*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.0.17023/) :snowflake:
+last [**experimental** release - *version 1.18.0.17025*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.0.17025/) :snowflake:
