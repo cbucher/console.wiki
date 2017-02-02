@@ -17,6 +17,7 @@ Open the manual (press F1 in ConsoleZ) and follow instructions from`Using Consol
 
 ## Why am I limited in number of row/column?
 First: verify your settings.
+
 Second: Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings`section. **Windows** calculates the max number of row/column using the primary monitor size and the **Windows** console font size (do not confuse with ConsoleZ font!).
 
 ## How to use a Quake-style console animation?
