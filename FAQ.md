@@ -17,6 +17,7 @@ Open the manual (press F1 in ConsoleZ) and follow instructions from`Using Consol
 
 ## Why am I limited in number of row/column?
 First: verify your settings.
+
 Second: Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings`section. **Windows** calculates the max number of row/column using the primary monitor size and the **Windows** console font size (do not confuse with ConsoleZ font!).
 
 ## How to use a Quake-style console animation?
@@ -35,3 +36,9 @@ Rename it to reset configuration.
 ## How to configure ConsoleZ's language?
 ConsoleZ language loading follows Windows standard order: first the user language, second the system language and last the neutral language (english).
 Resource dlls, named (console_*<(ISO 639-2/B>*.dll), are optional. They can be renamed or deleted.
+
+## 64bits shell crashes on Loading / Attaching
+Verify the executable has been built with large address support enabled. (See https://github.com/cbucher/console/issues/354)
+
+## DLL injection has failed (reason: (GetThreadContext)The parameter is incorrect.
+You use 32bits version of ConsoleZ and attempt to load 64bits shell. **Install 64bits version of ConsoleZ on 64bits OSes!**

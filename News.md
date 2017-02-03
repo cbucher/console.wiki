@@ -1,4 +1,8 @@
-## 18/08/2016
+## 10/16/2016
+
+Experimental version 1.17.2.16290 has been released.
+
+## 08/18/2016
 
 Experimental version 1.17.1.16230 has been released.
 
