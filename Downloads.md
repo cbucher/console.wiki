@@ -13,7 +13,7 @@
 
 ***
 
-last [**beta** release - *version 1.17.2.16311*](https://dl.bintray.com/cbucher/ConsoleZ/1.17.2.16311/)
+last [**beta** release - *version 1.18.0.17041*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.0.17041/)  :heavy_exclamation_mark:
 
 ***
 
