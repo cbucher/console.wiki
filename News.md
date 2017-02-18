@@ -1,3 +1,7 @@
+## 02/18/2017
+
+Stable version 1.18.0.17048 has been released.
+
 ## 10/16/2016
 
 Experimental version 1.17.2.16290 has been released.
