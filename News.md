@@ -1,3 +1,7 @@
+## 03/18/2017
+
+Beta version 1.18.1.17076 has been released.
+
 ## 02/18/2017
 
 Stable version 1.18.0.17048 has been released.
