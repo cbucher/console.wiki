@@ -1,4 +1,4 @@
-## last *stable* release - *version 1.18.0.17048*
+## last *stable* release - *version 1.18.0.17048* :heavy_exclamation_mark:
 
 #### **amd64/x64**
 * [github](https://github.com/cbucher/console/releases/download/1.18.0/ConsoleZ.x64.1.18.0.17048.zip)
@@ -13,7 +13,7 @@
 
 ***
 
-last [**beta** release - *version 1.18.1.17080*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.1.17080/) :heavy_exclamation_mark:
+last [**beta** release - *version 1.18.1.17080*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.1.17080/)
 
 ***
 
