@@ -15,10 +15,10 @@ If blank page with no content is displayed, then you have to disable the securit
 ## Why UI becomes strange/ugly/misaligned?
 Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings`section.
 
-## Why am I limited in number of row/column?
+## Why am I limited in number of rows/columns?
 First: verify your settings.
 
-Second: Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings`section. **Windows** calculates the max number of row/column using the primary monitor size and the **Windows** console font size (do not confuse with ConsoleZ font!).
+Second: Open the manual (press F1 in ConsoleZ) and follow instructions from`Using ConsoleZ/Language settings` section. **Windows** calculates the max number of row/column using the primary monitor size and the **Windows** console font size (do not confuse with ConsoleZ font!). Set this smaller to get more rows and/or columns. Do not choose a raster font if you need unicode support.
 
 ## How to use a Quake-style console animation?
 + This animation requires a global hotkey to hide/show the application. Assign a hotkey to the command *Activate ConsoleZ (global)* in *Settings/HotKeys*.
