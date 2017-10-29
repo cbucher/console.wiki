@@ -1,5 +1,14 @@
 ## last *stable* release - *version 1.18.2.17272* :heavy_exclamation_mark:
 
+### [Scoop](http://scoop.sh/)
+
+Install [ConsoleZ](https://github.com/lukesampson/scoop-extras/blob/master/consolez.json) using [Scoop](http://scoop.sh/). Version x64 or x86 is installed depending on your platform.
+
+```
+scoop bucket add extras
+scoop install consolez
+```
+
 #### **x86-64/amd64/x64**
 * [github](https://github.com/cbucher/console/releases/download/1.18.2/ConsoleZ.x64.1.18.2.17272.zip)
 * [chocolatey](https://chocolatey.org/packages/ConsoleZ)
