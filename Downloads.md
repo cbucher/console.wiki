@@ -1,4 +1,4 @@
-## last *stable* release - *version 1.18.2.17272* :heavy_exclamation_mark:
+## last *stable* release - *version 1.18.2.17272*
 
 ### GitHub
 
@@ -21,7 +21,7 @@ scoop install consolez
 
 ***
 
-last [**beta** release - *version 1.18.2.17256*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.2.17256/)
+last [**beta** release - *version 1.18.3.18120*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.3.18120/) :heavy_exclamation_mark:
 
 ***
 
