@@ -30,6 +30,21 @@ Icon: _Use shell icon_\
 Shell: `"C:\Program Files\Git\git-cmd.exe"`
 
 
+# MSYS2 MinGW32
+Icon: _C:\msys64\mingw32.exe_
+Shell: `C:\msys64\usr\bin\bash.exe --login -i -c 'MSYSTEM=MINGW32 exec bash'`
+
+
+# MSYS2 MinGW64
+Icon: _C:\msys64\mingw64.exe_
+Shell: `C:\msys64\usr\bin\bash.exe --login -i -c 'MSYSTEM=MINGW64 exec bash'`
+
+
+# MSYS2 MSYS
+Icon: _C:\msys64\msys2.exe_
+Shell: `C:\msys64\usr\bin\bash.exe --login -i -c 'MSYSTEM=MSYS exec bash'`
+
+
 ## PowerShell
 Icon: _Use shell icon_\
 Shell: `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe`
