@@ -22,7 +22,7 @@ Note that the startup directory setting has no effect on this shell, you need to
 
 ## Git Bash
 Icon: _C:\Program Files\Git\git-bash.exe_\
-Shell: `%windir%\system32\cmd.exe /c ""C:\Program Files\Git\bin\sh.exe" --login -i"`
+Shell: `"C:\Program Files\Git\bin\bash.exe" --login -i`
 
 
 ## Git CMD
