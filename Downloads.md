@@ -1,10 +1,10 @@
-## last *stable* release - *version 1.18.2.17272*
+## last *stable* release - *version 1.18.3.18143* :heavy_exclamation_mark:
 
 ### GitHub
 
-* [x86-64/amd64/x64](https://github.com/cbucher/console/releases/download/1.18.2/ConsoleZ.x64.1.18.2.17272.zip)
-* [x86-32/x86](https://github.com/cbucher/console/releases/download/1.18.2/ConsoleZ.x86.1.18.2.17272.zip)
-* [full = x86-64/amd64/x64 + x86 + legacy + debug symbols](https://github.com/cbucher/console/releases/download/1.18.2/ConsoleZ.1.18.2.17272.7z)
+* [x86-64/amd64/x64](https://github.com/cbucher/console/releases/download/1.18.3/ConsoleZ.x64.1.18.3.18143.zip)
+* [x86-32/x86](https://github.com/cbucher/console/releases/download/1.18.3/ConsoleZ.x86.1.18.3.18143.zip)
+* [full = x86-64/amd64/x64 + x86 + legacy + debug symbols](https://github.com/cbucher/console/releases/download/1.18.3/ConsoleZ.1.18.3.18143.7z)
 
 ### Chocolatey
 
@@ -21,7 +21,7 @@ scoop install consolez
 
 ***
 
-last [**beta** release - *version 1.18.3.18120*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.3.18120/) :heavy_exclamation_mark:
+last [**beta** release - *version 1.18.3.18120*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.3.18120/)
 
 ***
 
