@@ -1,3 +1,7 @@
+## 05/23/2018
+
+Stable version 1.18.3.18143 has been released.
+
 ## 09/30/2017
 
 Stable version 1.18.2.17272 has been released.
