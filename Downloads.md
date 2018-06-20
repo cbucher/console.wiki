@@ -27,4 +27,4 @@ last [**beta** release - *version 1.18.3.18120*](https://dl.bintray.com/cbucher/
 
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [**experimental** release - *version 1.18.3.18076*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.3.18076/)
+last [**experimental** release - *version 1.18.4.18171*](https://dl.bintray.com/cbucher/ConsoleZ/1.18.4.18171/)
