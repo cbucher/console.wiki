@@ -21,10 +21,13 @@ scoop install consolez
 
 ***
 
-last [**beta** release - *version 1.19.0.19092*](https://dl.bintray.com/cbucher/ConsoleZ/1.19.0.19092/)
+>## last **beta** release - *version *
 
 ***
 
+## last **experimental** release - *version 1.20.0.21157*
 **WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
 
-last [**experimental** release - *version 1.20.0.21039*](https://dl.cloudsmith.io/public/cbucher/consolez/raw/versions/1.20.0.21039/ConsoleZ.1.20.0.21039.7z)
+* [x86-64/amd64/x64](https://dl.cloudsmith.io/public/cbucher/consolez/raw/files/ConsoleZ.x64.1.20.0.21157.zip)
+* [x86-32/x86](https://dl.cloudsmith.io/public/cbucher/consolez/raw/files/ConsoleZ.x86.1.20.0.21157.zip)
+* [full = x86-64/amd64/x64 + x86 + legacy + debug symbols](https://dl.cloudsmith.io/public/cbucher/consolez/raw/files/ConsoleZ.1.20.0.21157.7z)
