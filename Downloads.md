@@ -1,5 +1,4 @@
-## last *stable* release - *1.19.0.19104* :heavy_exclamation_mark:
-
+## last **stable** release - *version 1.19.0.19104*
 ### GitHub
 
 * [x86-64/amd64/x64](https://github.com/cbucher/console/releases/download/1.19.0/ConsoleZ.x64.1.19.0.19104.zip)
@@ -21,13 +20,13 @@ scoop install consolez
 
 ***
 
->## last **beta** release - *version *
+## last **beta** release - *version 1.20.0.21164* :heavy_exclamation_mark:
+
+* [x86-64/amd64/x64](https://dl.cloudsmith.io/public/cbucher/consolez/raw/files/ConsoleZ.x64.1.20.0.21164.zip)
+* [x86-32/x86](https://dl.cloudsmith.io/public/cbucher/consolez/raw/files/ConsoleZ.x86.1.20.0.21164.zip)
+* [full = x86-64/amd64/x64 + x86 + legacy + debug symbols](https://dl.cloudsmith.io/public/cbucher/consolez/raw/files/ConsoleZ.1.20.0.21164.7z)
 
 ***
 
-## last **experimental** release - *version 1.20.0.21157*
-**WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
-
-* [x86-64/amd64/x64](https://dl.cloudsmith.io/public/cbucher/consolez/raw/files/ConsoleZ.x64.1.20.0.21157.zip)
-* [x86-32/x86](https://dl.cloudsmith.io/public/cbucher/consolez/raw/files/ConsoleZ.x86.1.20.0.21157.zip)
-* [full = x86-64/amd64/x64 + x86 + legacy + debug symbols](https://dl.cloudsmith.io/public/cbucher/consolez/raw/files/ConsoleZ.1.20.0.21157.7z)
+>## last **experimental** release - *version*
+>**WARNING!** _experimental version is a 'work in progress'! It can be incomplete or unstable._
